@@ -4,5 +4,5 @@
       ‎ 
 <a href="https://listography.com/Eivie">READ BEFORE U INT</a>          
 <p align="left">
-</p>I like Funny valentine. Follow me for W funny valentine and Joseph Joestar shady facts 
+</p>idgaf anymore bruh keep talking shit about me and saying things 
   
