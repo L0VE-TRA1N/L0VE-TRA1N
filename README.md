@@ -4,5 +4,5 @@
       ‎ 
 <a href="https://listography.com/Eivie">READ BEFORE U INT</a>          
 <p align="left">
-</p>idgaf anymore bruh keep talking shit about me and saying things 
+</p> my love Танюха! @sipjasmine @SealMegumiShop @quinzeledyu
   
